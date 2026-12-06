@@ -1,0 +1,14 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "nextjs",
+  "functions": {
+    "src/app/api/analyze/route.ts": {
+      "maxDuration": 30,
+      "memory": 1024
+    },
+    "src/app/api/download/route.ts": {
+      "maxDuration": 30,
+      "memory": 1024
+    }
+  }
+}
